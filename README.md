@@ -41,7 +41,11 @@ The site currently has no placeholders. When you have approved testimonials or c
 
 ## Updating CSS or JS
 
-When you change `styles.css` or `script.js`, bump the version number in each page's link (e.g. `styles.css?v=4` → `?v=5`) so returning visitors get the new file.
+When you change `styles.css` or `script.js`, bump the version number in each page's link (e.g. `styles.css?v=6` → `?v=7`) so returning visitors get the new file.
+
+## Adding a product
+
+The header's **Products** menu is built from the `PRODUCTS` list in the site's build script. To add a product, create its page (for example `new-product.html`) and add one line to `PRODUCTS` with the page, the name and a one-line description. If you edit the HTML by hand instead, add a matching `<li>` to the `nav-drop-menu` list in every page's header.
 
 ## Footer notice
 

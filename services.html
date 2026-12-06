@@ -20,7 +20,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=5">
+  <link rel="stylesheet" href="styles.css?v=6">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -35,7 +35,10 @@
       </button>
       <nav class="nav" id="site-nav" aria-label="Main navigation">
         <a href="services.html" aria-current="page">Services</a>
-        <a href="gtm-ai.html">AA GTM AI</a>
+        <div class="nav-drop">
+          <button class="nav-drop-btn" type="button" aria-expanded="false" aria-controls="products-menu">Products<svg aria-hidden="true" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M6 9l6 6 6-6"/></svg></button>
+          <ul class="nav-drop-menu" id="products-menu"><li><a href="gtm-ai.html"><b>AA GTM AI</b><span>Business growth intelligence</span></a></li></ul>
+        </div>
         <a href="about.html">About</a>
         <a href="how-we-engage.html">How We Engage</a>
         <a href="insights.html">Insights</a>
@@ -130,6 +133,6 @@
       <p>Content on this website may not be reproduced or used without written permission from Adyah Associates LLC.</p>
     </div>
   </footer>
-  <script src="script.js?v=5" defer></script>
+  <script src="script.js?v=6" defer></script>
 </body>
 </html>

@@ -20,6 +20,15 @@ if (toggle && nav) {
   });
 }
 
+// Products dropdown: click/tap to toggle, Esc or outside click to close
+document.querySelectorAll('.nav-drop').forEach(drop => {
+  const btn = drop.querySelector('.nav-drop-btn');
+  const setOpen = open => { drop.classList.toggle('open', open); btn.setAttribute('aria-expanded', String(open)); };
+  btn.addEventListener('click', e => { e.stopPropagation(); setOpen(!drop.classList.contains('open')); });
+  drop.addEventListener('keydown', e => { if (e.key === 'Escape') { setOpen(false); btn.focus(); } });
+  document.addEventListener('click', e => { if (!drop.contains(e.target)) setOpen(false); });
+});
+
 // Current year in footer
 document.querySelectorAll('.year').forEach(el => { el.textContent = new Date().getFullYear(); });
 
