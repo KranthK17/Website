@@ -1,6 +1,6 @@
 # aadhyaassociates.com
 
-Static website for Aadhya Associates LLC: plain HTML, CSS and JavaScript, with no build step.
+Static website for Aadhya Associates (Adyah Associates LLC): plain HTML, CSS and JavaScript, with no build step.
 
 ## Pages
 
@@ -9,6 +9,7 @@ Static website for Aadhya Associates LLC: plain HTML, CSS and JavaScript, with n
 | `index.html` | Home |
 | `about.html` | About Us (mission, founder, approach) |
 | `services.html` | The five core services, with anchors `#strategy`, `#operations`, `#financial`, `#market`, `#startup` |
+| `gtm-ai.html` | AA GTM AI product page (information only, no product link while in testing) |
 | `how-we-engage.html` | Engagement process, engagement types and what clients receive |
 | `insights.html` | Article list |
 | `insights-*.html` | The three published articles |
@@ -40,8 +41,12 @@ The site currently has no placeholders. When you have approved testimonials or c
 
 ## Updating CSS or JS
 
-When you change `styles.css` or `script.js`, bump the version number in each page's link (e.g. `styles.css?v=3` → `?v=4`) so returning visitors get the new file.
+When you change `styles.css` or `script.js`, bump the version number in each page's link (e.g. `styles.css?v=6` → `?v=7`) so returning visitors get the new file.
+
+## Adding a product
+
+The header's **Products** menu is built from the `PRODUCTS` list in the site's build script. To add a product, create its page (for example `new-product.html`) and add one line to `PRODUCTS` with the page, the name and a one-line description. If you edit the HTML by hand instead, add a matching `<li>` to the `nav-drop-menu` list in every page's header.
 
 ## Footer notice
 
-Every page carries the footer "© Aadhya Associates LLC. All rights reserved." together with a notice that content may not be reproduced without written permission.
+Every page carries the footer "© Adyah Associates LLC, doing business as Aadhya Associates. All rights reserved." together with a notice that content may not be reproduced without written permission.
