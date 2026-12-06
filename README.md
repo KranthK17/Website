@@ -9,6 +9,7 @@ Static website for Aadhya Associates (Adyah Associates LLC): plain HTML, CSS and
 | `index.html` | Home |
 | `about.html` | About Us (mission, founder, approach) |
 | `services.html` | The five core services, with anchors `#strategy`, `#operations`, `#financial`, `#market`, `#startup` |
+| `gtm-ai.html` | AA GTM AI product page (information only, no product link while in testing) |
 | `how-we-engage.html` | Engagement process, engagement types and what clients receive |
 | `insights.html` | Article list |
 | `insights-*.html` | The three published articles |
@@ -40,7 +41,7 @@ The site currently has no placeholders. When you have approved testimonials or c
 
 ## Updating CSS or JS
 
-When you change `styles.css` or `script.js`, bump the version number in each page's link (e.g. `styles.css?v=3` → `?v=4`) so returning visitors get the new file.
+When you change `styles.css` or `script.js`, bump the version number in each page's link (e.g. `styles.css?v=4` → `?v=5`) so returning visitors get the new file.
 
 ## Footer notice
 

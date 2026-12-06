@@ -23,6 +23,13 @@ if (toggle && nav) {
 // Current year in footer
 document.querySelectorAll('.year').forEach(el => { el.textContent = new Date().getFullYear(); });
 
+// Preselect the contact form interest from ?interest=...
+const interest = document.getElementById('interest');
+if (interest) {
+  const want = new URLSearchParams(location.search).get('interest');
+  if (want && [...interest.options].some(o => o.value === want)) interest.value = want;
+}
+
 // Contact form (Formspree)
 // Setup: create a form at https://formspree.io, then replace YOUR_FORM_ID
 // in the form's action attribute on contact.html with your form ID.
