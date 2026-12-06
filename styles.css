@@ -351,8 +351,8 @@ input:focus,textarea:focus{border-color:var(--gold);box-shadow:0 0 0 3px rgba(20
 .gtm-flow li span{display:block;font:700 11px 'DM Sans',sans-serif;letter-spacing:1.8px;color:var(--gold2);margin-bottom:2px}
 .gtm-flow li.more{font:500 15px 'DM Sans',sans-serif;color:#c9d3da}
 .gtm-flow li.more::before{background:var(--gold2)}
-.conf-label{font-size:11px!important;letter-spacing:1.8px;text-transform:uppercase;font-weight:700;color:var(--muted);margin:26px 0 10px}
-.conf-row{display:flex;flex-wrap:wrap;gap:8px}
+
+
 .conf{font-size:13px;font-weight:600;padding:6px 14px;border-radius:20px;border:1px solid}
 .conf-hi{background:#e6f2ea;color:#245c3b;border-color:#b9dcc5}
 .conf-md{background:#fbf1dc;color:#7a5512;border-color:#ecd3a0}
@@ -378,3 +378,18 @@ select:focus{border-color:var(--gold);box-shadow:0 0 0 3px rgba(201,148,56,.15)}
 
 @media(max-width:1000px){.card-grid.two{grid-template-columns:1fr}}
 @media(max-width:700px){.gtm-flow li{font-size:18px}.claim-card{padding:24px}}
+.step .guardrail{font-size:13px!important;color:var(--gold-dark)!important;font-style:italic;margin-top:10px!important}
+.commit-grid.three{grid-template-columns:repeat(3,1fr)}
+.gtm-claims{align-items:start}
+.gtm-claims .copy-block .claim-card{margin-top:26px}
+.conf-list{list-style:none;margin:0;padding:0}
+.conf-list li{display:flex;gap:14px;align-items:center;padding:12px 0;border-bottom:1px solid var(--line)}
+.conf-list .conf{flex:none;width:118px;text-align:center}
+.conf-def{font-size:14.5px;color:var(--muted)}
+.not-do{max-width:860px;margin:44px auto 0;border:1px solid rgba(255,255,255,.14);padding:28px 32px}
+.not-do h3{font-size:22px;margin:0 0 12px}
+.not-do ul{margin:0;padding:0;list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:10px 30px}
+.not-do li{color:#c9d3da;font-size:14.5px;padding-left:24px;position:relative}
+.not-do li::before{content:'✕';position:absolute;left:0;color:var(--gold2);font-size:12px;top:2px}
+@media(max-width:1000px){.commit-grid.three{grid-template-columns:1fr}}
+@media(max-width:700px){.not-do ul{grid-template-columns:1fr}.not-do{padding:22px}.conf-list li{flex-direction:column;align-items:flex-start;gap:6px}}
